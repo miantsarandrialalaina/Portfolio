@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miantsa Fitia - Portfolio</title>
+  
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Particules animées -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Bouton scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">↑</button>
+
+  <!-- Notification toast -->
+  <div id="toast" class="toast"></div>
+
+  <div class="container">
+    <div class="cv-card">
+      <!-- Header avec photo -->
+      <div class="profile-header">
+        <div class="profile-img-container">
+          <img src="myjpg.jpg" 
+               alt="Photo de profil de Miantsa Fitia" 
+               class="profile-img" 
+               id="profileImg"
+               onerror="this.src='https://via.placeholder.com/180x180?text=MF'"
+               data-tooltip="Cliquez pour agrandir">
+        </div>
+        <h1>Miantsa Fitia Fehizoro</h1>
+        <div class="title">Étudiant | Développeuse Web</div>
+      </div>
+
+      <!-- Contenu principal -->
+      <div class="content">
+        <!-- État Civil -->
+        <div class="section" id="section1">
+          <h2 class="section-title">
+            <i>📋</i> État Civil
+          </h2>
+          <div class="info-grid">
+            <div class="info-item" data-tooltip="Cliquez pour copier" data-copy="ANDRILALAINA">
+              <strong>Nom</strong>
+              <span>ANDRILALAINA</span>
+            </div>
+            <div class="info-item" data-tooltip="Cliquez pour copier" data-copy="Miantsa Fitia Fehizoro">
+              <strong>Prénom</strong>
+              <span>Miantsa Fitia Fehizoro</span>
+            </div>
+            <div class="info-item" data-tooltip="Cliquez pour copier" data-copy="03 Août 2007 à Antsirabe">
+              <strong>Né(e) le</strong>
+              <span>03 Août 2007 à Antsirabe</span>
+            </div>
+            <div class="info-item" data-tooltip="Non renseigné">
+              <strong>CIN</strong>
+              <span>—</span>
+            </div>
+            <div class="info-item" data-tooltip="Cliquez pour copier" data-copy="Célibataire">
+              <strong>Situation</strong>
+              <span>Célibataire</span>
+            </div>
+            <div class="info-item" data-tooltip="Cliquez pour copier" data-copy="Malagasy">
+              <strong>Nationalité</strong>
+              <span>Malagasy</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="section" id="section2">
+          <h2 class="section-title">
+            <i>📱</i> Contact
+          </h2>
+          <div class="contact-grid">
+            <div class="contact-card" data-copy="0344907474" data-tooltip="Cliquez pour copier">
+              <span class="contact-icon">📞</span>
+              <span class="contact-detail">034 49 07 474</span>
+            </div>
+            <div class="contact-card" data-copy="MiantsaFitia" data-tooltip="Cliquez pour copier">
+              <span class="contact-icon">✉️</span>
+              <span class="contact-detail">MiantsaFitia</span>
+            </div>
+            <div class="contact-card" data-copy="0332898627" data-tooltip="Cliquez pour copier">
+              <span class="contact-icon">💬</span>
+              <span class="contact-detail">033 28 98 627</span>
+            </div>
+            <div class="contact-card" data-link="https://facebook.com/" data-tooltip="Ouvrir Facebook">
+              <span class="contact-icon">📘</span>
+              <span class="contact-detail">Miantsa Andrilalaina</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Études -->
+        <div class="section" id="section3">
+          <h2 class="section-title">
+            <i>🎓</i> Études et Diplômes
+          </h2>
+          <ul class="info-list">
+            <li data-diploma="CEPE">
+              <strong>2018</strong>
+              <span>CEPE à LPL Mangarivotra</span>
+            </li>
+            <li data-diploma="BEPC">
+              <strong>2022</strong>
+              <span>BEPC à LPL Mangarivotra</span>
+            </li>
+            <li data-diploma="Baccalauréat">
+              <strong>2025</strong>
+              <span>Baccalauréat à LPL Mangarivotra</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Compétences -->
+        <div class="section" id="section4">
+          <h2 class="section-title">
+            <i>💪</i> Compétences
+          </h2>
+          
+          <div class="skills-group">
+            <strong class="skills-title">Langues :</strong>
+            <div class="badge-container">
+              <span class="badge" data-skill="Français">🇫🇷 Français courant</span>
+              <span class="badge" data-skill="Anglais">🇬🇧 Anglais courant</span>
+              <span class="badge" data-skill="Chinois">🇨🇳 Chinois (base)</span>
+            </div>
+          </div>
+          
+          <div class="skills-group">
+            <strong class="skills-title">Informatique :</strong>
+            <div class="badge-container">
+              <span class="badge" data-skill="Excel">📊 Excel</span>
+              <span class="badge" data-skill="Word">📝 Word</span>
+              <span class="badge" data-skill="HTML">🌐 HTML</span>
+              <span class="badge" data-skill="CSS">🎨 CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Loisirs -->
+        <div class="section" id="section5">
+          <h2 class="section-title">
+            <i>⚡</i> Loisirs et Activités
+          </h2>
+          <div class="hobbies-grid">
+            <div class="hobby-card" data-hobby="Basketball">
+              <div class="hobby-title">🏀</div>
+              <div class="hobby-text">Basket-ball</div>
+            </div>
+            <div class="hobby-card" data-hobby="Scoutisme">
+              <div class="hobby-title">⛺</div>
+              <div class="hobby-text">Scoutisme</div>
+            </div>
+            <div class="hobby-card" data-hobby="Emitech">
+              <div class="hobby-title">💻</div>
+              <div class="hobby-text">Emitech</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
